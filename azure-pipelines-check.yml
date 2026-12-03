@@ -13,7 +13,7 @@ pool:
 variables:
   - group: ghcr-vars
   - name: img
-    value: ghcr.io/mgolla002/harness_demo   # use the exact package name from GitHub
+    value: ghcr.io/mgolla002/harness-demo   # use the exact package name from GitHub
 
 steps:
 - script: |
