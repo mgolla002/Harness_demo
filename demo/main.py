@@ -7,7 +7,7 @@ VERSION = os.getenv("APP_VERSION", "dev")
 
 @app.route("/")
 def home():
-    return "Hello from Harness"
+    return "Happy Day"
 
 
 @app.route("/version")
