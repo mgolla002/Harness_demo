@@ -7,7 +7,7 @@ VERSION = os.getenv("APP_VERSION", "dev")
 
 @app.route("/")
 def home():
-    return "Happy Day"
+    return "Tokens are up to date"
 
 
 @app.route("/version")
